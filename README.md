@@ -9,6 +9,7 @@
 <p align="center">
   <a href="https://tfelix.dev/"><img src="assets/portfolio.svg" alt="Portfólio" width="148" height="32"/></a>
   <a href="https://www.linkedin.com/in/felixthenrique/"><img src="assets/linkedin.svg" alt="LinkedIn" width="148" height="32"/></a>
+  <a href="mailto:felixthenrique@gmail.com"><img src="assets/email.svg" alt="E-mail" width="148" height="32"/></a>
 </p>
 
 ## Sobre mim
