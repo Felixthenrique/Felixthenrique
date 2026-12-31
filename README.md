@@ -25,8 +25,7 @@ Estou em busca de uma oportunidade de estágio em desenvolvimento de software pa
     <td>
       <img src="assets/tech/java-original.svg" width="29" height="29" alt="Java" title="Java"/>
       <img src="assets/tech/spring-original.svg" width="29" height="29" alt="Spring Boot" title="Spring Boot"/>
-      <img src="assets/tech/maven-original.svg" width="29" height="29" alt="Maven" title="Maven"/>
-      &nbsp; Java · Spring Boot · Maven
+      &nbsp; Java · Spring Boot
     </td>
   </tr>
   <tr>
