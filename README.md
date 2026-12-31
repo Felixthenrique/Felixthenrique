@@ -64,6 +64,8 @@ Aplicação full-stack com contas, transações, Pix simulado, extrato e produto
 
 **Stack:** Java · Spring Boot · PostgreSQL · React · TypeScript
 
+O pipeline de CI no GitHub Actions executa testes automatizados de backend e frontend, além do build.
+
 [Repositório](https://github.com/Felixthenrique/nimbo-bank) · [Demo online](https://nimbo.tfelix.dev/) · [Estudo de caso](https://tfelix.dev/#/projetos/nimbo)
 
 ### Infraestrutura pessoal
