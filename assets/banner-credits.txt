@@ -1,4 +1,4 @@
-Artwork adapted for the static profile banner from the same ASCII Koi rendering used on tfelix.dev. Original project and license notices follow.
+Artwork adapted for the static and animated profile banners from the same ASCII Koi rendering used on tfelix.dev. The GIF uses the same licensed koi raster and stationary lily artwork, with a deterministic periodic swimming path and animated rain. Original project and license notices follow.
 
 Third-party notices — tfelix.dev
 ASCII Koi 0.1.1 by Jerry Xiao (https://github.com/i098/ascii-koi)

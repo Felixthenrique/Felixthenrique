@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/intro-pond.png" alt="Thiago Felix — Software development | Java, Spring Boot, React e TypeScript" width="100%"/>
+  <img src="assets/intro-pond.gif" alt="Thiago Felix — Software development | Java, Spring Boot, React e TypeScript" width="100%"/>
 </p>
 
 <p align="center">
