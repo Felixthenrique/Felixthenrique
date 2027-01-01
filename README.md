@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/intro.svg" alt="Thiago Felix — Software development | Java, Spring Boot, React e TypeScript" width="100%"/>
+  <img src="assets/intro-pond.png" alt="Thiago Felix — Software development | Java, Spring Boot, React e TypeScript" width="100%"/>
 </p>
 
 <p align="center">
@@ -77,5 +77,5 @@ Ambiente de hospedagem de projetos em um servidor Linux, com Docker, Nginx, HTTP
 ---
 
 <p align="center">
-  Mais sobre meus projetos em <a href="https://tfelix.dev/"><b>tfelix.dev</b></a>.
+  <a href="assets/banner-credits.txt">Créditos da arte ASCII</a> · Mais sobre meus projetos em <a href="https://tfelix.dev/"><b>tfelix.dev</b></a>.
 </p>
